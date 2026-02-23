@@ -1,0 +1,7 @@
+D:\BS Gaming\Semester 2\OOP\Lab\application\bin\Debug\application.exe.config
+D:\BS Gaming\Semester 2\OOP\Lab\application\bin\Debug\application.exe
+D:\BS Gaming\Semester 2\OOP\Lab\application\bin\Debug\application.pdb
+D:\BS Gaming\Semester 2\OOP\Lab\application\obj\Debug\application.csproj.AssemblyReference.cache
+D:\BS Gaming\Semester 2\OOP\Lab\application\obj\Debug\application.csproj.CoreCompileInputs.cache
+D:\BS Gaming\Semester 2\OOP\Lab\application\obj\Debug\application.exe
+D:\BS Gaming\Semester 2\OOP\Lab\application\obj\Debug\application.pdb
